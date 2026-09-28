@@ -110,6 +110,15 @@ body{
     box-shadow: 0px 0px 24px 2px black;
 }
 
+/* placeholder until Fogwood has landscape art, same as Marked's "Coming soon" tile */
+.fixed-bg-fogwood{
+    min-height: 700px;
+    display: grid;
+    place-content: center;
+    border: 1px dashed #44384b;
+    box-shadow: 0px 0px 24px 2px black;
+}
+
 .fixed-bg-octo h1{
     margin: auto;
     position: relative;
